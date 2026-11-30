@@ -1,4 +1,4 @@
-<img src="assets/banner-perfil.png" alt="Andrés Zambrana Linares · 2º DAM · Desarrollador de software" width="100%" />
+<img src="assets/cabecera.png" alt="Andrés Zambrana Linares · 2º DAM · Desarrollador de software" width="100%" />
 
 Estudio 2º de Desarrollo de Aplicaciones Multiplataforma (DAM). Hago aplicaciones web y móviles y herramientas de gestión para negocios: puntos de venta, inventario, reservas y paneles internos.
 
