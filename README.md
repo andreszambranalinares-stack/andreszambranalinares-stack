@@ -1,15 +1,15 @@
-<img src="assets/profile-banner.png" alt="Andrés Zambrana Linares · 2.º DAM · Desarrollador de software" width="100%" />
+<img src="assets/banner-perfil.png" alt="Andrés Zambrana Linares · 2º DAM · Desarrollador de software" width="100%" />
 
-Estudio 2.º de Desarrollo de Aplicaciones Multiplataforma (DAM). Hago aplicaciones web y móviles y herramientas de gestión para negocios: puntos de venta, inventario, reservas y paneles internos.
+Estudio 2º de Desarrollo de Aplicaciones Multiplataforma (DAM). Hago aplicaciones web y móviles y herramientas de gestión para negocios: puntos de venta, inventario, reservas y paneles internos.
 
-[![Web personal](https://img.shields.io/badge/Web_personal-0F1B2D?style=flat-square&logo=githubpages&logoColor=F2B544)](https://andreszambranalinares-stack.github.io/)
-[![Proyectos](https://img.shields.io/badge/Proyectos-0F1B2D?style=flat-square&logo=github&logoColor=white)](#proyectos)
-[![Formación](https://img.shields.io/badge/Formación-0F1B2D?style=flat-square&logo=bookstack&logoColor=white)](#formación)
+[![Web personal](https://img.shields.io/badge/Web_personal-0F1B2D?style=flat-square)](https://andreszambranalinares-stack.github.io/)
+[![Proyectos](https://img.shields.io/badge/Proyectos-0F1B2D?style=flat-square)](#proyectos)
+[![Formación](https://img.shields.io/badge/Formación-0F1B2D?style=flat-square)](#formación)
 
 ### Tecnologías
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,ts,js,react,angular,cs,dotnet,postgres,supabase,docker,html,css,git&perline=14" alt="Java, Spring, TypeScript, JavaScript, React, Angular, C#, .NET, PostgreSQL, Supabase, Docker, HTML, CSS, Git" />
+  <img src="https://skillicons.dev/icons?i=java,ts,js,angular,cs,dotnet,postgres,supabase,docker,html,css,git&perline=12" alt="Java, TypeScript, JavaScript, Angular, C#, .NET, PostgreSQL, Supabase, Docker, HTML, CSS, Git" />
 </p>
 
 ### Proyectos
