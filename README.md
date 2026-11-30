@@ -1,32 +1,45 @@
-<img src="assets/profile-banner.svg" alt="Andrés Zambrana Linares · Desarrollo de software" width="100%" />
+<img src="assets/profile-banner.png" alt="Andrés Zambrana Linares · 2.º DAM · Desarrollador de software" width="100%" />
 
-**Estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM).** Desarrollo aplicaciones web y herramientas de gestión. Me interesa conectar interfaces claras con la lógica y los datos que necesitan para funcionar.
+Estudio 2.º de Desarrollo de Aplicaciones Multiplataforma (DAM). Hago aplicaciones web y móviles y herramientas de gestión para negocios: puntos de venta, inventario, reservas y paneles internos.
 
-**Java · JavaScript · TypeScript · React · Spring Boot · PostgreSQL**
+[![Web personal](https://img.shields.io/badge/Web_personal-0F1B2D?style=flat-square&logo=githubpages&logoColor=F2B544)](https://andreszambranalinares-stack.github.io/)
+[![Proyectos](https://img.shields.io/badge/Proyectos-0F1B2D?style=flat-square&logo=github&logoColor=white)](#proyectos)
+[![Formación](https://img.shields.io/badge/Formación-0F1B2D?style=flat-square&logo=bookstack&logoColor=white)](#formación)
 
-[Web personal](https://andreszambranalinares-stack.github.io/) · [Proyectos](#proyectos-destacados) · [Trabajos del curso](#proyectos-y-ejercicios-del-curso)
+### Tecnologías
 
-### Proyectos destacados
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,ts,js,react,angular,cs,dotnet,postgres,supabase,docker,html,css,git&perline=14" alt="Java, Spring, TypeScript, JavaScript, React, Angular, C#, .NET, PostgreSQL, Supabase, Docker, HTML, CSS, Git" />
+</p>
 
-| Proyecto | Qué hace |
+### Proyectos
+
+| Proyecto | Qué hace | Tecnologías |
+| --- | --- | --- |
+| **[Jerez Bus](https://github.com/andreszambranalinares-stack/jerez-bus)**<br>[Abrir web](https://jerez-bus-facil.andreszambranalinare.chatgpt.site) | Líneas, paradas y horarios de los autobuses de Jerez. Planifica trayectos y guarda rutas favoritas. | React · TypeScript · Drizzle |
+| **[LA.PAKI GEMZZ](https://github.com/andreszambranalinares-stack/lapakigemzz)**<br>[Abrir web](https://andreszambranalinares-stack.github.io/lapakigemzz/) | Web de LA.PAKI GEMZZ: galería de trabajos con filtros, catálogo y contacto para reservas. | HTML · CSS · JavaScript |
+| **[Compás](https://github.com/andreszambranalinares-stack/Comp-s)** | Convierte una tablet Android en un panel de macros para Windows: atajos, programas y control multimedia por la WiFi de casa, sin cuentas ni nube. | TypeScript · Node.js |
+| **[Carta de Reyes](https://github.com/andreszambranalinares-stack/carta-de-reyes)** | App familiar: cada uno escribe su carta y los demás reservan en secreto qué van a regalar. El dueño de la carta no ve las reservas. | JavaScript · Supabase |
+| **[Alimentación Miguel](https://github.com/andreszambranalinares-stack/TPVAlimentacion-Miguel)** | TPV e inventario para una tienda de alimentación: caja, lector de códigos de barras, stock e informes. | Java · Spring Boot · React · PostgreSQL |
+| **[Zambrana TPV](https://github.com/andreszambranalinares-stack/Zambrana-TPV)**<br>[Abrir web](https://andreszambranalinares-stack.github.io/Zambrana-TPV/) | Punto de venta para hostelería: mesas, comandas, roles de usuario y gestión de alérgenos. | JavaScript · PWA |
+
+### Trabajo para empresas
+
+He desarrollado herramientas internas para **Marruzella S.L.** Ese código no está publicado: prefiero mantenerlo en privado.
+
+### Formación
+
+| Repositorio | Contenido |
 | --- | --- |
-| **[Jerez Bus](https://github.com/andreszambranalinares-stack/jerez-bus)** · [Abrir](https://jerez-bus-facil.andreszambranalinare.chatgpt.site) | Consulta de líneas, paradas y horarios; planificación de trayectos.<br><sub>React · TypeScript · Vinext</sub> |
-| **[LA.PAKI GEMZZ](https://github.com/andreszambranalinares-stack/lapakigemzz)** · [Abrir](https://andreszambranalinares-stack.github.io/lapakigemzz/) | Web visual con galería filtrable, catálogo y contacto para reservas.<br><sub>HTML · CSS · JavaScript</sub> |
-| **[ZamProp](https://github.com/andreszambranalinares-stack/ZamProp)** · [Abrir](https://andreszambranalinares-stack.github.io/ZamProp/) | Gestión local de propiedades, alquileres, inquilinos y recibos.<br><sub>JavaScript · localStorage</sub> |
-| **[Panel Personal](https://github.com/andreszambranalinares-stack/GestorPersonal)** · [Abrir](https://andreszambranalinares-stack.github.io/GestorPersonal/) | Finanzas, tareas, hábitos y calendario en una PWA.<br><sub>JavaScript · PWA · Supabase opcional</sub> |
-| **[Alimentación Miguel](https://github.com/andreszambranalinares-stack/TPVAlimentacion-Miguel)** | TPV, inventario, códigos de barras e informes para una tienda.<br><sub>Java · Spring Boot · React · PostgreSQL</sub> |
-| **[Zambrana TPV](https://github.com/andreszambranalinares-stack/Zambrana-TPV)** · [Abrir](https://andreszambranalinares-stack.github.io/Zambrana-TPV/) | Punto de venta para hostelería con mesas, comandas y roles.<br><sub>JavaScript · PWA</sub> |
+| **[recetarios-dam](https://github.com/andreszambranalinares-stack/recetarios-dam)** · [Web](https://andreszambranalinares-stack.github.io/recetarios-dam/) | Apuntes de Desarrollo de Interfaces, Programación de Servicios y Procesos y Programación Multimedia, publicados con GitHub Pages. |
+| **DACSN** | Despliegue de Aplicaciones en Contenedores y Servicios en la Nube:<br>[Prácticas del curso](https://github.com/andreszambranalinares-stack/dacsn-2627) · [Forgejo con Docker Compose](https://github.com/andreszambranalinares-stack/DACSN-2026-FORGEJO) · [Actividad 3.3: tienda](https://github.com/andreszambranalinares-stack/DACSN-Actividad3.3) · [Acortador de URLs](https://github.com/andreszambranalinares-stack/DACSN-YouURLS) |
+| **[AngularCurso](https://github.com/andreszambranalinares-stack/AngularCurso)** | Ejercicios de Angular organizados por bloques: componentes, servicios y formularios. |
+| **[MAUICurso](https://github.com/andreszambranalinares-stack/MAUICurso)** | Proyectos de .NET MAUI de Desarrollo de Interfaces: calculadora, ahorcado, lista de tareas, navegación, estilos y MVVM. |
 
-### Proyectos y ejercicios del curso
+### pahartARTE
 
-Trabajos, ejercicios y materiales de estudio que realizo durante DAM.
+Proyecto de diseño de interfaces para pahartARTE. Incluye wireframes, mockups de escritorio y de móvil (16 pantallas en cada versión) y un análisis de usabilidad, accesibilidad y diseño visual. El repositorio es privado.
 
-| Área | Trabajos realizados |
-| --- | --- |
-| Entornos de Desarrollo | [Validador de socios](https://github.com/andreszambranalinares-stack/ProyectoFinalEntornosDesarrolo): revisión de correos en CSV, interfaz web y versión Node.js. |
-| Herramientas de desarrollo | Prácticas de validación de correos con [Claude](https://github.com/andreszambranalinares-stack/ProyectoEntornosClaude) y [Cursor](https://github.com/andreszambranalinares-stack/ProyectoEntornosCursor). |
-| Lenguaje de Marcas | [Material de estudio](https://github.com/andreszambranalinares-stack/lenguajemarcas) con teoría, glosario y ejercicios. |
-| Java | [Apuntes y ejercicios interactivos](https://github.com/andreszambranalinares-stack/apuntes) · [Versión móvil](https://github.com/andreszambranalinares-stack/apuntesMovil). |
-| Entornos de Desarrollo: teoría | [Apuntes del módulo](https://github.com/andreszambranalinares-stack/apuntesDesarrollo). |
+---
 
-Otros repositorios del curso: [Despliegue y nube](https://github.com/andreszambranalinares-stack/dacsn-2627) y [Proyecto final de Lenguaje de Marcas](https://github.com/andreszambranalinares-stack/ProyectoFinalLenguajeMarcas), todavía sin contenido.
+<sub>Contacto y más proyectos en mi [web personal](https://andreszambranalinares-stack.github.io/).</sub>
