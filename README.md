@@ -16,7 +16,7 @@ Estudio 2º de Desarrollo de Aplicaciones Multiplataforma (DAM). Hago aplicacion
 
 | Proyecto | Qué hace | Tecnologías |
 | --- | --- | --- |
-| **[Jerez Bus](https://github.com/andreszambranalinares-stack/jerez-bus)**<br>[Abrir web](https://jerez-bus-facil.andreszambranalinare.chatgpt.site) | Líneas, paradas y horarios de los autobuses de Jerez. Planifica trayectos y guarda rutas favoritas. | React, TypeScript, Drizzle |
+| **[Jerez Bus](https://github.com/andreszambranalinares-stack/jerez-bus)**<br>[Abrir web](https://jerez-bus-facil.andreszambranalinare.chatgpt.site) | Líneas, paradas y horarios de los autobuses de Jerez de la Frontera. Planifica trayectos y guarda rutas favoritas. | React, TypeScript, Drizzle |
 | **[LA.PAKI GEMZZ](https://github.com/andreszambranalinares-stack/lapakigemzz)**<br>[Abrir web](https://andreszambranalinares-stack.github.io/lapakigemzz/) | Web de gemas dentales: galería de trabajos con filtros, catálogo y reserva de citas. | HTML, CSS, JavaScript |
 | **[Compás](https://github.com/andreszambranalinares-stack/Compas)** | Convierte una tablet Android en un panel de macros para Windows: atajos, programas y control multimedia por la WiFi de casa, sin cuentas ni nube. | TypeScript, Node.js |
 | **[Carta de Reyes](https://github.com/andreszambranalinares-stack/carta-de-reyes)** | App familiar: cada uno escribe su carta y los demás reservan en secreto qué van a regalar. El dueño de la carta no ve las reservas. | JavaScript, Supabase |
